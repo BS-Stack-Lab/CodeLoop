@@ -1,0 +1,9 @@
+build/
+.DS_Store
+
+# Local previews, practice data and editor settings
+/Preview/
+/Problems/
+/problems.json
+.env
+.env.*
