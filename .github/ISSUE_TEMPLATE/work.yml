@@ -1,0 +1,42 @@
+name: CodeLoop 작업
+description: 변경 전에 목적과 검증 기준을 기록합니다.
+body:
+  - type: markdown
+    attributes:
+      value: 공개 이슈입니다. 개인 문제, 풀이 기록과 인증 정보는 제외해 주세요.
+  - type: textarea
+    id: purpose
+    attributes:
+      label: 목적
+      description: 사용자가 겪는 문제와 기대 결과를 작성합니다.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 범위
+      description: 이번 작업에 포함할 내용과 제외할 내용을 구분합니다.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 완료 조건
+      description: 정상 동작과 예외 상황의 기대 결과를 작성합니다.
+      placeholder: |
+        - [ ] 정상 흐름에서 기대 결과를 확인한다.
+        - [ ] 실패 시 기존 데이터를 보존한다.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: 검증 방법
+      description: 검증 환경, 재현 순서, 관련 테스트를 적습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: 관련 작업
+      description: 선행 이슈나 의존성이 있으면 연결합니다.
